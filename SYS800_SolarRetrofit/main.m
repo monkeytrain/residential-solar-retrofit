@@ -2,6 +2,11 @@
 % Run from the project root containing data/, +sim/, and +econ/.
 % Homeowner inputs are collected interactively once per run.
 clear; clc; close all;
+diary off;
+resultsDir = fullfile(pwd,'results',char(datetime('now','Format','yyyyMMdd_HHmmss_SSS')));
+mkdir(resultsDir);
+diary(fullfile(resultsDir,'command_window.txt'));
+try
 
 %% Homeowner inputs
 analysisStartYear = 2027;
@@ -54,3 +59,11 @@ run('decision_analysis.m');
 fprintf('\n=== GENERATING REPORT FIGURES ===\n');
 run('report_figures.m');
 fprintf('\n=== INTEGRATED MODEL COMPLETED ===\n');
+
+export_results(resultsDir);
+diary off;
+catch ME
+    fprintf(2,'%s\n',getReport(ME,'extended'));
+    diary off;
+    rethrow(ME);
+end
