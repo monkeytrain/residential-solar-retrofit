@@ -1,0 +1,662 @@
+Enter home square footage (sq ft): 1545
+Enter existing PV capacity (kW): 4
+Enter PV installation/interconnection year: 2014
+
+=== SELECTED HOMEOWNER INPUTS ===
+Home size: 1545 sq ft
+Existing PV capacity: 4.00 kW
+PV installation/interconnection year: 2014
+Derived PV age in 2027: 13 years
+Assumed NEM expiration year: 2034
+
+=== RUNNING TECHNICAL MODEL ===
+
+=== HOMEOWNER CONFIGURATION ===
+Location: Palmdale, California
+Home square footage: 1545 sq ft
+Household category: Medium
+ResStock floor-area range: 1500-1999 sq ft
+ResStock building ID: 198638
+Existing PV capacity: 4.00 kW
+PV installation/interconnection year: 2014
+Existing PV age: 13.0 years
+PVWatts reference capacity: 6.00 kW
+[Warning: Table variable names that were not valid MATLAB identifiers have been modified. Since table variable names must be unique, any table variable names that happened to match
+the new identifiers also have been modified.] 
+
+=== ANNUAL INPUT SUMMARY ===
+Annual household demand: 11851.84 kWh
+Annual existing PV generation: 6804.51 kWh
+Existing PV retention factor: 0.9369
+
+=== MODEL VERIFICATION ===
+PVWatts: 8760 hourly records; ResStock: 35040 15-min records. PASS
+Baseline: 11851.8 kWh demand, 6804.5 kWh aged PV, 8436.5 kWh imports, 3389.2 kWh exports.
+Monthly aggregation and baseline scenario: PASS
+PV-only cross-checks and scenario trends: PASS
+All 15 battery scenarios: SOC, power limits, nonnegative flows: PASS
+Maximum hourly energy balance residual: 0.000000000000 kWh
+Maximum hourly SOC balance residual: 0.000000000000 kWh
+All verification checks passed.
+
+=== ECONOMIC MODEL VERIFICATION ===
+2026 NEM/NBT hourly tariff alignment: PASS
+All 15 scenarios under NEM 1.0, NEM 2.0, and NBT: PASS
+Baseline annual costs: NEM1 $2636.81 | NEM2 $2636.81 | NBT $3192.37
+NOTE: Rounded retail tariffs and simplified utility settlement; zero-NBC sensitivity. Not verified utility bills.
+
+=== TECHNICAL PERFORMANCE METRICS ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>PVGeneration_kWh</strong>    <strong>GridImports_kWh</strong>    <strong>GridExports_kWh</strong>    <strong>PVSelfConsumption_pct</strong>    <strong>SelfSufficiency_pct</strong>    <strong>GridImportReduction_pct</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>________________</strong>    <strong>_______________</strong>    <strong>_______________</strong>    <strong>_____________________</strong>    <strong>___________________</strong>    <strong>_______________________</strong>
+
+        0                  0                  6804.5             8436.5             3389.2                50.192                  28.817                        0         
+        0                  5                  6804.5             6802.1             1573.1                76.881                  42.607                   19.374         
+        0                 10                  6804.5             5632.3             273.41                95.982                  52.477                   33.239         
+        0                 15                  6804.5             5389.4              3.473                99.949                  54.527                   36.119         
+        0                 20                  6804.5             5386.3                  0                   100                  54.553                   36.156         
+        2                  0                   10436             8109.2             6693.2                35.863                  31.579                   3.8801         
+        2                  5                   10436             6407.3             4802.3                53.983                  45.938                   24.053         
+        2                 10                   10436             4794.2             3009.8                71.159                  59.549                   43.174         
+        2                 15                   10436             3418.9             1480.1                85.817                  71.153                   59.475         
+        2                 20                   10436             2853.6             851.99                91.836                  75.923                   66.176         
+        4                  0                   14067             7916.8              10132                27.973                  33.202                   6.1605         
+        4                  5                   14067             6198.3             8222.7                41.547                  47.702                   26.531         
+        4                 10                   14067             4527.4             6366.2                54.744                    61.8                   46.335         
+        4                 15                   14067             3006.3             4672.2                66.787                  74.634                   64.365         
+        4                 20                   14067             2158.4             3724.8                73.521                  81.788                   74.416         
+
+Technical performance metrics verification PASSED.
+
+=== RUNNING LIFECYCLE ANALYSIS ===
+
+=== SCE + EPIC REFERENCE ENERGY COMPARISON ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>SCE_NetValue</strong>    <strong>EPIC_NetValue</strong>    <strong>CombinedNetValue</strong>    <strong>EnergyValueSavings</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>____________</strong>    <strong>_____________</strong>    <strong>________________</strong>    <strong>__________________</strong>
+
+        0                  0                1554.4           1061.2            2615.6                    0      
+        0                  5                1500.5           886.69            2387.2               228.35      
+        0                 10                1485.9           807.38            2293.3               322.25      
+        0                 15                1489.4            804.7            2294.1                321.5      
+        0                 20                1489.5           804.85            2294.4               321.21      
+        2                  0                604.14           606.98            1211.1               1404.4      
+        2                  5                545.19           418.13            963.31               1652.2      
+        2                 10                528.19           313.99            842.18               1773.4      
+        2                 15                532.61           263.68            796.29               1819.3      
+        2                 20                542.87           260.33            803.19               1812.4      
+        4                  0               -346.09           152.76           -193.33               2808.9      
+        4                  5               -404.86          -37.181           -442.04               3057.6      
+        4                 10               -421.18           -142.4           -563.58               3179.1      
+        4                 15                -412.9           -191.1              -604               3219.6      
+        4                 20               -396.37          -196.97           -593.34               3208.9      
+
+All 15 reference scenarios verified.
+Reference tariff energy valuation only; annual utility billing adjustments not yet applied.
+
+=== PRELIMINARY ANNUAL SCE + EPIC SETTLEMENT ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>PreliminaryAnnualCost</strong>    <strong>PreliminaryAnnualSavings</strong>    <strong>NetSurplus_kWh</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>_____________________</strong>    <strong>________________________</strong>    <strong>______________</strong>
+
+        0                  0                    2905.4                          0                      0    
+        0                  5                      2677                     228.35                      0    
+        0                 10                    2583.1                     322.25                      0    
+        0                 15                    2583.9                      321.5                      0    
+        0                 20                    2584.2                     321.21                      0    
+        2                  0                    1500.9                     1404.4                      0    
+        2                  5                    1253.1                     1652.2                      0    
+        2                 10                      1132                     1773.4                      0    
+        2                 15                    1086.1                     1819.3                      0    
+        2                 20                      1093                     1812.4                      0    
+        4                  0                    309.65                     2595.7                 2215.3    
+        4                  5                    168.35                       2737                 2024.4    
+        4                 10                    179.49                     2725.9                 1838.7    
+        4                 15                    189.86                     2715.5                 1665.9    
+        4                 20                    195.83                     2709.5                 1566.4    
+
+All 15 preliminary annual settlements PASSED.
+NOTE: Excludes baseline credits, NBC, CCA-CRS, taxes, climate credits, and other adjustments.
+=== NET SURPLUS COMPENSATION SENSITIVITY ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>Savings_NoSurplus</strong>    <strong>Savings_6Cents</strong>    <strong>Savings_10Cents</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>_________________</strong>    <strong>______________</strong>    <strong>_______________</strong>
+
+        0                  0                       0                   0                 0     
+        0                  5                  228.35              228.35            228.35     
+        0                 10                  322.25              322.25            322.25     
+        0                 15                   321.5               321.5             321.5     
+        0                 20                  321.21              321.21            321.21     
+        2                  0                  1404.4              1404.4            1404.4     
+        2                  5                  1652.2              1652.2            1652.2     
+        2                 10                  1773.4              1773.4            1773.4     
+        2                 15                  1819.3              1819.3            1819.3     
+        2                 20                  1812.4              1812.4            1812.4     
+        4                  0                  2462.8              2595.7            2684.3     
+        4                  5                  2615.6                2737              2818     
+        4                 10                  2615.6              2725.9            2799.4     
+        4                 15                  2615.6              2715.5            2782.1     
+        4                 20                  2615.6              2709.5            2772.2     
+
+Surplus compensation sensitivity PASSED.
+
+=== RETROFIT TARIFF ELIGIBILITY SCREEN ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>PreservesExistingNEM</strong>    <strong>ExpectedTariff</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>____________________</strong>    <strong>______________</strong>
+
+        0                  0                    true             "Existing NEM"
+        0                  5                    true             "Existing NEM"
+        0                 10                    true             "Existing NEM"
+        0                 15                    true             "Existing NEM"
+        0                 20                    true             "Existing NEM"
+        2                  0                    false            "NBT"         
+        2                  5                    false            "NBT"         
+        2                 10                    false            "NBT"         
+        2                 15                    false            "NBT"         
+        2                 20                    false            "NBT"         
+        4                  0                    false            "NBT"         
+        4                  5                    false            "NBT"         
+        4                 10                    false            "NBT"         
+        4                 15                    false            "NBT"         
+        4                 20                    false            "NBT"         
+
+Tariff eligibility screening PASSED.
+
+=== TARIFF-TRANSITION-ADJUSTED ECONOMICS ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>ExpectedTariff</strong>    <strong>TransitionCost_NEM1</strong>    <strong>TransitionSavings_NEM1</strong>    <strong>TransitionCost_NEM2</strong>    <strong>TransitionSavings_NEM2</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>______________</strong>    <strong>___________________</strong>    <strong>______________________</strong>    <strong>___________________</strong>    <strong>______________________</strong>
+
+        0                  0             "Existing NEM"          2636.8                        0                  2636.8                        0        
+        0                  5             "Existing NEM"          2405.7                   231.08                  2405.7                   231.08        
+        0                 10             "Existing NEM"          2310.5                   326.27                  2310.5                   326.27        
+        0                 15             "Existing NEM"          2309.8                   326.99                  2309.8                   326.99        
+        0                 20             "Existing NEM"          2310.1                   326.71                  2310.1                   326.71        
+        2                  0             "NBT"                   2940.1                  -303.31                  2940.1                  -303.31        
+        2                  5             "NBT"                   2207.4                   429.44                  2207.4                   429.44        
+        2                 10             "NBT"                   1631.4                   1005.4                  1631.4                   1005.4        
+        2                 15             "NBT"                   1214.9                     1422                  1214.9                     1422        
+        2                 20             "NBT"                   1089.4                   1547.4                  1089.4                   1547.4        
+        4                  0             "NBT"                   2712.8                  -76.027                  2712.8                  -76.027        
+        4                  5             "NBT"                   1973.6                   663.16                  1973.6                   663.16        
+        4                 10             "NBT"                   1384.7                   1252.1                  1384.7                   1252.1        
+        4                 15             "NBT"                   928.45                   1708.4                  928.45                   1708.4        
+        4                 20             "NBT"                   721.65                   1915.2                  721.65                   1915.2        
+
+Tariff-transition economic verification PASSED.
+
+=== INITIAL RETROFIT INVESTMENT ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>PVInitialCost</strong>    <strong>BatteryInitialCost</strong>    <strong>InitialInvestment</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>_____________</strong>    <strong>__________________</strong>    <strong>_________________</strong>
+
+        0                  0                     0                  0                     0      
+        0                  5                     0               5000                  5000      
+        0                 10                     0              10000                 10000      
+        0                 15                     0              15000                 15000      
+        0                 20                     0              20000                 20000      
+        2                  0                  5900                  0                  5900      
+        2                  5                  5900               5000                 10900      
+        2                 10                  5900              10000                 15900      
+        2                 15                  5900              15000                 20900      
+        2                 20                  5900              20000                 25900      
+        4                  0                 11800                  0                 11800      
+        4                  5                 11800               5000                 16800      
+        4                 10                 11800              10000                 21800      
+        4                 15                 11800              15000                 26800      
+        4                 20                 11800              20000                 31800      
+
+Initial investment verification PASSED.
+
+=== LIFECYCLE ECONOMIC COMPARISON ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>InitialInvestment</strong>    <strong>TransitionSavings_NEM1</strong>    <strong>NPV_NEM1</strong>    <strong>DiscountedPayback_NEM1</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>_________________</strong>    <strong>______________________</strong>    <strong>________</strong>    <strong>______________________</strong>
+
+        0                  0                       0                       0                  0              NaN          
+        0                  5                    5000                  231.08            -2120.3              NaN          
+        0                 10                   10000                  326.27              -5934              NaN          
+        0                 15                   15000                  326.99             -10925              NaN          
+        0                 20                   20000                  326.71             -15928              NaN          
+        2                  0                    5900                 -303.31             -10527              NaN          
+        2                  5                   10900                  429.44            -6395.6              NaN          
+        2                 10                   15900                  1005.4            -4217.6              NaN          
+        2                 15                   20900                    1422            -4026.8              NaN          
+        2                 20                   25900                  1547.4            -7463.2              NaN          
+        4                  0                   11800                 -76.027             -14442              NaN          
+        4                  5                   16800                  663.16             -10230              NaN          
+        4                 10                   21800                  1252.1            -7891.4              NaN          
+        4                 15                   26800                  1708.4            -7204.9              NaN          
+        4                 20                   31800                  1915.2            -9627.7              NaN          
+
+Lifecycle economic verification PASSED.
+
+=== BATTERY COST BREAK-EVEN ANALYSIS ===
+    <strong>BatteryCapacity_kWh</strong>    <strong>AnnualSavings</strong>    <strong>BreakEvenInstalledCostPerKWh</strong>
+    <strong>___________________</strong>    <strong>_____________</strong>    <strong>____________________________</strong>
+
+             5                231.08                   575.94           
+            10                326.27                    406.6           
+            15                326.99                   271.66           
+            20                326.71                   203.58           
+
+Battery cost break-even verification PASSED.
+
+=== BATTERY COST SENSITIVITY ===
+    <strong>BatteryCostPerKWh</strong>      <strong>NPV</strong>  
+    <strong>_________________</strong>    <strong>_______</strong>
+
+           300            1379.7
+           450            629.72
+           600           -120.28
+           800           -1120.3
+          1000           -2120.3
+          1200           -3120.3
+
+
+=== DISCOUNT RATE SENSITIVITY ===
+    <strong>RealDiscountRate</strong>      <strong>NPV</strong>  
+    <strong>________________</strong>    <strong>_______</strong>
+
+          0.02          -1221.6
+          0.03          -1562.2
+          0.05          -2120.3
+          0.07            -2552
+           0.1          -3032.7
+
+
+=== ANNUAL SAVINGS SENSITIVITY ===
+    <strong>SavingsMultiplier</strong>      <strong>NPV</strong>  
+    <strong>_________________</strong>    <strong>_______</strong>
+
+           0.5           -3560.1
+          0.75           -2840.2
+             1           -2120.3
+          1.25           -1400.4
+           1.5           -680.42
+             2            759.43
+
+Lifecycle sensitivity verification PASSED.
+
+=== RANKED BASE-CASE ECONOMIC RESULTS ===
+    <strong>Rank</strong>    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>ExpectedTariff</strong>    <strong>InitialInvestment</strong>    <strong>TransitionSavings_NEM1</strong>    <strong>NPV_NEM1</strong>    <strong>DiscountedPayback_NEM1</strong>
+    <strong>____</strong>    <strong>__________</strong>    <strong>___________________</strong>    <strong>______________</strong>    <strong>_________________</strong>    <strong>______________________</strong>    <strong>________</strong>    <strong>______________________</strong>
+
+      1         0                  0             "Existing NEM"              0                       0                  0              NaN          
+      2         0                  5             "Existing NEM"           5000                  231.08            -2120.3              NaN          
+      3         2                 15             "NBT"                   20900                    1422            -4026.8              NaN          
+      4         2                 10             "NBT"                   15900                  1005.4            -4217.6              NaN          
+      5         0                 10             "Existing NEM"          10000                  326.27              -5934              NaN          
+      6         2                  5             "NBT"                   10900                  429.44            -6395.6              NaN          
+      7         4                 15             "NBT"                   26800                  1708.4            -7204.9              NaN          
+      8         2                 20             "NBT"                   25900                  1547.4            -7463.2              NaN          
+      9         4                 10             "NBT"                   21800                  1252.1            -7891.4              NaN          
+     10         4                 20             "NBT"                   31800                  1915.2            -9627.7              NaN          
+     11         4                  5             "NBT"                   16800                  663.16             -10230              NaN          
+     12         2                  0             "NBT"                    5900                 -303.31             -10527              NaN          
+     13         0                 15             "Existing NEM"          15000                  326.99             -10925              NaN          
+     14         4                  0             "NBT"                   11800                 -76.027             -14442              NaN          
+     15         0                 20             "Existing NEM"          20000                  326.71             -15928              NaN          
+
+
+Preferred configuration: +0 kW PV, 0 kWh battery
+Preferred configuration NPV: $0.00
+Base-case economic ranking verification PASSED.
+
+=== NEM EXPIRATION LIFECYCLE COMPARISON ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>NPV_NEM1</strong>    <strong>NPV_WithNEMExpiration</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>________</strong>    <strong>_____________________</strong>
+
+        0                  0                   0                  0       
+        0                  5             -2120.3              965.9       
+        0                 10               -5934            -665.88       
+        0                 15              -10925              -5186       
+        0                 20              -15928             -10182       
+        2                  0              -10527            -6818.6       
+        2                  5             -6395.6            -2686.8       
+        2                 10             -4217.6            -508.76       
+        2                 15             -4026.8            -317.95       
+        2                 20             -7463.2            -3754.4       
+        4                  0              -14442             -10734       
+        4                  5              -10230            -6521.6       
+        4                 10             -7891.4            -4182.6       
+        4                 15             -7204.9            -3496.1       
+        4                 20             -9627.7            -5918.9       
+
+NEM expiration verification PASSED.
+
+=== EQUIPMENT DEGRADATION TRAJECTORIES ===
+    <strong>CalendarYear</strong>    <strong>PVRetention</strong>    <strong>BatteryAgeYears</strong>    <strong>BatteryCapacityRetention</strong>
+    <strong>____________</strong>    <strong>___________</strong>    <strong>_______________</strong>    <strong>________________________</strong>
+
+        2027                1             0                         1         
+        2028            0.995             1                      0.98         
+        2029          0.99003             2                    0.9604         
+        2030          0.98507             3                   0.94119         
+        2031          0.98015             4                   0.92237         
+        2032          0.97525             5                   0.90392         
+        2033          0.97037             6                   0.88584         
+        2034          0.96552             7                   0.86813         
+        2035          0.96069             8                   0.85076         
+        2036          0.95589             9                   0.83375         
+        2037          0.95111            10                   0.81707         
+        2038          0.94635            11                   0.80073         
+        2039          0.94162            12                   0.78472         
+        2040          0.93691            13                   0.76902         
+        2041          0.93223            14                   0.75364         
+        2042          0.92757            15                   0.73857         
+        2043          0.92293            16                    0.7238         
+        2044          0.91832            17                   0.70932         
+        2045          0.91372            18                   0.69514         
+        2046          0.90916            19                   0.68123         
+
+Equipment degradation verification PASSED.
+
+=== DEGRADED HOURLY SIMULATION TEST ===
+    <strong>CalendarYear</strong>    <strong>AnnualPV_kWh</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>AnnualImports_kWh</strong>    <strong>AnnualExports_kWh</strong>
+    <strong>____________</strong>    <strong>____________</strong>    <strong>___________________</strong>    <strong>_________________</strong>    <strong>_________________</strong>
+
+        2027           6804.5                  5                6802.1               1573.1      
+        2046           6186.4             3.4062                7392.3                 1602      
+
+Degraded hourly simulation verification PASSED.
+
+=== FULL 20-YEAR ENERGY SIMULATION ===
+Scenario-year simulations completed: 300
+Baseline imports, 2027: 8436.5 kWh
+Baseline imports, 2046: 8515.5 kWh
+Baseline exports, 2027: 3389.2 kWh
+Baseline exports, 2046: 2850.0 kWh
+Full 20-year energy simulation verification PASSED.
+
+=== PV EXPANSION CONSISTENCY CHECK ===
+Maximum PV generation difference: 0.0000000000 kWh
+Maximum grid import difference: 0.0000000000 kWh
+Maximum grid export difference: 0.0000000000 kWh
+PV expansion consistency verification PASSED.
+
+=== LIFECYCLE HOURLY DATA VERIFICATION ===
+
+Year 2027:
+Baseline imports: 8436.5 kWh
+5 kWh battery imports: 6802.1 kWh
+Baseline exports: 3389.2 kWh
+5 kWh battery exports: 1573.1 kWh
+
+Year 2036:
+Baseline imports: 8473.7 kWh
+5 kWh battery imports: 7104.5 kWh
+Baseline exports: 3126.3 kWh
+5 kWh battery exports: 1604.9 kWh
+
+Year 2046:
+Baseline imports: 8515.5 kWh
+5 kWh battery imports: 7392.3 kWh
+Baseline exports: 2850.0 kWh
+5 kWh battery exports: 1602.0 kWh
+
+Lifecycle hourly data verification PASSED.
+
+=== 20-YEAR UTILITY COST VERIFICATION ===
+Scenario-year billing calculations: 900
+
+Year 2027:
+Baseline NEM1: $2636.81
+5 kWh battery NEM1: $2405.73
+Baseline NBT: $3192.37
+5 kWh battery NBT: $2499.00
+
+Year 2036:
+Baseline NEM1: $2737.18
+5 kWh battery NEM1: $2548.51
+Baseline NBT: $3215.07
+5 kWh battery NBT: $2641.08
+
+Year 2046:
+Baseline NEM1: $2843.51
+5 kWh battery NEM1: $2695.37
+Baseline NBT: $3239.66
+5 kWh battery NBT: $2777.65
+
+20-year utility cost verification PASSED.
+
+=== DEGRADATION-ADJUSTED LIFECYCLE NPV ===
+Analysis period: 2027-2046
+Assumed NEM expiration: 2034
+Real discount rate: 5.0%
+
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>NPV_Degraded</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>____________</strong>
+
+        0                  0                     0   
+        0                  5               -163.35   
+        0                 10               -1850.2   
+        2                 15               -2303.9   
+        2                 10               -2387.4   
+        2                  5               -3924.7   
+        2                 20               -4825.6   
+        4                 15               -5749.7   
+        0                 15                 -6002   
+        4                 10               -6178.6   
+        2                  0               -6756.9   
+        4                 20               -7328.5   
+        4                  5               -7831.9   
+        4                  0                -10755   
+        0                 20                -10951   
+
+Baseline NPV: $0.00
+5 kWh battery NPV: $-163.35
+
+Degradation-adjusted lifecycle NPV verification PASSED.
+
+=== DEGRADATION-ADJUSTED BATTERY BREAK-EVEN ===
+    <strong>BatteryCapacity_kWh</strong>    <strong>CurrentNPV</strong>    <strong>BreakEvenInstalledCost_perkWh</strong>
+    <strong>___________________</strong>    <strong>__________</strong>    <strong>_____________________________</strong>
+
+             5              -163.35                 967.33            
+            10              -1850.2                 814.98            
+            15                -6002                 599.87            
+            20               -10951                 452.45            
+
+Battery break-even verification PASSED.
+
+=== NEM EXPIRATION SENSITIVITY ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>NPV_Expire2030</strong>    <strong>NPV_Expire2034</strong>    <strong>NPV_Expire2038</strong>    <strong>NPV_Expire2047</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>______________</strong>    <strong>______________</strong>    <strong>______________</strong>    <strong>______________</strong>
+
+        0                  0                      0                 0                 0                 0    
+        0                  5                 1131.9           -163.35           -1145.8           -2573.3    
+        0                 10                 413.79           -1850.2           -3600.9           -6207.2    
+        2                  5                -2341.7           -3924.7             -5141           -6932.5    
+
+NEM expiration sensitivity verification PASSED.
+
+=== ELECTRICITY RATE ESCALATION SENSITIVITY ===
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>NPV_Minus1pct</strong>    <strong>NPV_ZeroPct</strong>    <strong>NPV_Plus1pct</strong>    <strong>NPV_Plus2pct</strong>    <strong>NPV_Plus3pct</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>_____________</strong>    <strong>___________</strong>    <strong>____________</strong>    <strong>____________</strong>    <strong>____________</strong>
+
+        0                  0                      0               0              0               0               0   
+        0                  5                -602.23         -163.35         328.93          881.46            1502   
+        0                 10                -2619.7         -1850.2        -985.42         -13.064          1080.8   
+        2                  5                  -4609         -3924.7        -3157.8         -2297.6         -1331.9   
+
+Rate escalation sensitivity verification PASSED.
+
+=== COMBINED BATTERY COST AND RATE SENSITIVITY ===
+    <strong>BatteryCost_perkWh</strong>    <strong>RateMinus1pct</strong>    <strong>RateZeroPct</strong>    <strong>RatePlus1pct</strong>    <strong>RatePlus2pct</strong>    <strong>RatePlus3pct</strong>
+    <strong>__________________</strong>    <strong>_____________</strong>    <strong>___________</strong>    <strong>____________</strong>    <strong>____________</strong>    <strong>____________</strong>
+
+            500               1897.8          2336.6         2828.9          3381.5            4002   
+            600               1397.8          1836.6         2328.9          2881.5            3502   
+            700               897.77          1336.6         1828.9          2381.5            3002   
+            800               397.77          836.65         1328.9          1881.5            2502   
+            900              -102.23          336.65         828.93          1381.5            2002   
+           1000              -602.23         -163.35         328.93          881.46            1502   
+           1100              -1102.2         -663.35        -171.07          381.46            1002   
+           1200              -1602.2         -1163.4        -671.07         -118.54          501.99   
+
+Combined sensitivity verification PASSED.
+
+=== HOUSEHOLD EFFICIENCY SENSITIVITY ===
+    <strong>DemandReduction_pct</strong>    <strong>FirstYearSavings</strong>    <strong>PV_Gross20YearSavings</strong>    <strong>BreakEvenUpfrontCost</strong>
+    <strong>___________________</strong>    <strong>________________</strong>    <strong>_____________________</strong>    <strong>____________________</strong>
+
+             5                  231.01                2477.6                   2477.6       
+            10                  462.02                4951.9                   4951.9       
+            15                  693.02                  7423                     7423       
+
+Efficiency sensitivity verification PASSED.
+
+=== HOUSEHOLD LOAD-SHIFTING SENSITIVITY ===
+    <strong>RequestedShift_kWhPerDay</strong>    <strong>ActualShift_kWhPerYear</strong>    <strong>FirstYearSavings</strong>    <strong>PV_Gross20YearSavings</strong>
+    <strong>________________________</strong>    <strong>______________________</strong>    <strong>________________</strong>    <strong>_____________________</strong>
+
+               1                          365                   70.36                1460.7        
+               2                          730                  140.72                  2911        
+               3                         1095                  211.08                4346.2        
+
+Load-shifting energy conservation verification PASSED.
+
+=== FINAL RETROFIT DECISION SUMMARY ===
+
+PV AND BATTERY STRATEGIES:
+    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>LifecycleNPV</strong>
+    <strong>__________</strong>    <strong>___________________</strong>    <strong>____________</strong>
+
+        0                  0                     0   
+        0                  5               -163.35   
+        0                 10               -1850.2   
+        2                 15               -2303.9   
+        2                 10               -2387.4   
+        2                  5               -3924.7   
+        2                 20               -4825.6   
+        4                 15               -5749.7   
+        0                 15                 -6002   
+        4                 10               -6178.6   
+        2                  0               -6756.9   
+        4                 20               -7328.5   
+        4                  5               -7831.9   
+        4                  0                -10755   
+        0                 20                -10951   
+
+
+ENERGY EFFICIENCY STRATEGIES:
+    <strong>DemandReduction_pct</strong>    <strong>MaximumBreakEvenUpfrontCost</strong>
+    <strong>___________________</strong>    <strong>___________________________</strong>
+
+             5                       2477.6           
+            10                       4951.9           
+            15                         7423           
+
+
+LOAD-SHIFTING STRATEGIES:
+    <strong>RequestedShift_kWhPerDay</strong>    <strong>ActualShift_kWhPerYear</strong>    <strong>MaximumBreakEvenUpfrontCost</strong>
+    <strong>________________________</strong>    <strong>______________________</strong>    <strong>___________________________</strong>
+
+               1                          365                       1460.7           
+               2                          730                         2911           
+               3                         1095                       4346.2           
+
+
+BEST PV/BATTERY DECISION:
+Added PV: 0.0 kW
+Battery: 0.0 kWh
+20-year NPV: $0.00
+
+Final decision summary verification PASSED.
+
+=== FINAL INTEGRATED MODEL VERIFICATION ===
+                   <strong>VerificationTest</strong>                    <strong>Passed</strong>
+    <strong>_______________________________________________</strong>    <strong>______</strong>
+
+    "20-year simulation dimensions"                    true  
+    "Nonnegative energy flows"                         true  
+    "First-year technical consistency"                 true  
+    "First-year economic consistency"                  true  
+    "Zero baseline incremental NPV"                    true  
+    "Configured NEM expiration reproduces base NPV"    true  
+    "Zero escalation reproduces base NPV"              true  
+    "Combined sensitivity reproduces base NPV"         true  
+    "Load-shifting annual energy conservation"         true  
+    "Efficiency does not increase grid imports"        true  
+
+Verification tests passed: 10 of 10
+Final integrated model verification PASSED.
+
+=== AHP DECISION ANALYSIS ===
+
+Confirm permitted limits with owner/lessor, installer and utility.
+Maximum upfront budget ($, Inf for unrestricted): Inf
+Maximum permitted and compatible added PV (kW; 0 if unconfirmed): 4
+Maximum permitted and compatible battery (kWh; 0 if unconfirmed): 20
+Efficiency improvements feasible? (0=no, 1=yes): 1
+Maximum feasible daily load shift (kWh): 3
+Upfront cost for 5% efficiency ($; Enter for representative estimate 400): 400
+Upfront cost for 10% efficiency ($; Enter for representative estimate 2000): 2000
+Upfront cost for 15% efficiency ($; Enter for representative estimate 8000): 8000
+Upfront cost for 1 kWh/day shift ($; Enter if unknown, 0 if free): 0
+Upfront cost for 2 kWh/day shift ($; Enter if unknown, 0 if free): 0
+Upfront cost for 3 kWh/day shift ($; Enter if unknown, 0 if free): 0
+
+Preference profiles are illustrative, not survey-derived.
+1 Financial; 2 Balanced; 3 Grid independence; 4 Custom
+Choose profile (1-4): 2
+         <strong>Criterion</strong>         <strong>Weight</strong> 
+    <strong>___________________</strong>    <strong>_______</strong>
+
+    "Economics"            0.33333
+    "Affordability"        0.33333
+    "Grid independence"    0.33333
+
+Consistency ratio: 0.0000
+            <strong>Alternative</strong>            <strong>InitialInvestment</strong>    <strong>LifecycleNPV</strong>    <strong>SelfSufficiency_pct</strong>    <strong>Feasible</strong>     <strong>Score</strong>     <strong>Rank</strong>    <strong>ExclusionReason</strong>
+    <strong>___________________________</strong>    <strong>_________________</strong>    <strong>____________</strong>    <strong>___________________</strong>    <strong>________</strong>    <strong>_______</strong>    <strong>____</strong>    <strong>_______________</strong>
+
+    "3 kWh/day shift"                        0             4346.2             37.364            true       0.72046      1           ""       
+    "2 kWh/day shift"                        0               2911              34.59            true       0.67172      2           ""       
+    "1 kWh/day shift"                        0             1460.7             31.732            true       0.62214      3           ""       
+    "10% efficiency"                      2000             2951.9             29.537            true       0.61985      4           ""       
+    "5% efficiency"                        400             2077.6             29.168            true       0.61525      5           ""       
+    "+0 kW PV / 5 kWh battery"            5000            -163.35             42.607            true       0.60277      6           ""       
+    "+0 kW PV / 10 kWh battery"          10000            -1850.2             52.477            true       0.57571      7           ""       
+    "No retrofit"                            0                  0             28.817            true       0.57196      8           ""       
+    "+2 kW PV / 15 kWh battery"          20900            -2303.9             71.153            true       0.56909      9           ""       
+    "+2 kW PV / 10 kWh battery"          15900            -2387.4             59.549            true       0.54666     10           ""       
+    "+2 kW PV / 20 kWh battery"          25900            -4825.6             75.923            true       0.49174     11           ""       
+    "15% efficiency"                      8000            -577.04             29.924            true        0.4825     12           ""       
+    "+2 kW PV / 5 kWh battery"           10900            -3924.7             45.938            true       0.47992     13           ""       
+    "+4 kW PV / 15 kWh battery"          26800            -5749.7             74.634            true       0.45406     14           ""       
+    "+0 kW PV / 15 kWh battery"          15000              -6002             54.527            true       0.44573     15           ""       
+    "+4 kW PV / 10 kWh battery"          21800            -6178.6               61.8            true       0.41637     16           ""       
+    "+4 kW PV / 20 kWh battery"          31800            -7328.5             81.788            true       0.41227     17           ""       
+    "+2 kW PV / 0 kWh battery"            5900            -6756.9             31.579            true       0.38026     18           ""       
+    "+4 kW PV / 5 kWh battery"           16800            -7831.9             47.702            true       0.34404     19           ""       
+    "+0 kW PV / 20 kWh battery"          20000             -10951             54.553            true       0.28564     20           ""       
+    "+4 kW PV / 0 kWh battery"           11800             -10755             33.202            true       0.24152     21           ""       
+
+Preferred alternative: 3 kWh/day shift (score 0.7205)
+
+=== GENERATING REPORT FIGURES ===
+
+=== ECONOMIC DECISION MATRIX ===
+    <strong>RetrofitCase</strong>    <strong>AddedPV_kW</strong>    <strong>BatteryCapacity_kWh</strong>    <strong>InitialInvestment</strong>    <strong>NPV_20Year</strong>    <strong>FinancialRank</strong>
+    <strong>____________</strong>    <strong>__________</strong>    <strong>___________________</strong>    <strong>_________________</strong>    <strong>__________</strong>    <strong>_____________</strong>
+
+          1             0                  0                       0                 0            1      
+          2             0                  5                    5000           -163.35            2      
+          3             0                 10                   10000           -1850.2            3      
+          4             0                 15                   15000             -6002            9      
+          5             0                 20                   20000            -10951           15      
+          6             2                  0                    5900           -6756.9           11      
+          7             2                  5                   10900           -3924.7            6      
+          8             2                 10                   15900           -2387.4            5      
+          9             2                 15                   20900           -2303.9            4      
+         10             2                 20                   25900           -4825.6            7      
+         11             4                  0                   11800            -10755           14      
+         12             4                  5                   16800           -7831.9           13      
+         13             4                 10                   21800           -6178.6           10      
+         14             4                 15                   26800           -5749.7            8      
+         15             4                 20                   31800           -7328.5           12      
+
+
+=== ADDITIONAL FIGURES VERIFIED ===
+
+=== REPORT FIGURES GENERATED: 10 ===
+
+=== AHP FIGURES GENERATED: 2 ===
+
+=== INTEGRATED MODEL COMPLETED ===
+Results exported to /MATLAB Drive/Repositories/residential-solar-retrofit/SYS800_SolarRetrofit/results/20261212_140756_413
