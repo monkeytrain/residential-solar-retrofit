@@ -1,0 +1,2 @@
+Alternative,Category,AddedPV_kW,BatteryCapacity_kWh,Efficiency_pct,Shift_kWhDay,InitialInvestment,LifecycleNPV,SelfSufficiency_pct,PVSelfConsumption_pct,GridImports_kWh,GridExports_kWh,Feasible,ExclusionReason,NPVUtility,CostUtility,SSRUtility,Score,Rank
+3 kWh/day shift,Load shifting,0,0,0,3,0,5130.64634359941,37.1972759891382,66.1009803967026,7443.27781839303,2260.87276457151,1,,1,1,0.160700761948047,0.720233587316016,1

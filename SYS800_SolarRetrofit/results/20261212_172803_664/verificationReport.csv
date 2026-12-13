@@ -1,0 +1,11 @@
+VerificationTest,Passed
+20-year simulation dimensions,1
+Nonnegative energy flows,1
+First-year technical consistency,1
+First-year economic consistency,1
+Zero baseline incremental NPV,1
+Configured NEM expiration reproduces base NPV,1
+Zero escalation reproduces base NPV,1
+Combined sensitivity reproduces base NPV,1
+Load-shifting annual energy conservation,1
+Efficiency does not increase grid imports,1
