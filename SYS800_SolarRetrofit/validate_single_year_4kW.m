@@ -117,6 +117,17 @@ metrics=table(quantity,actualTotal,modeledTotal,MAE,RMSE,biasPct,MAPE, ...
 writetable(metrics,fullfile(outDir,'validation_metrics.csv'));
 disp(metrics);
 
+%% Appendix F: composite household demand (noncontemporaneous actuals)
+observedDemand = actualTotal(3)+actualTotal(1)-actualTotal(2);
+modeledDemand = modeledTotal(3)+modeledTotal(1)-modeledTotal(2);
+EnergyQuantity = ["PV generation";"Grid imports";"Grid exports";"Calculated household demand"];
+Observed_kWh = [actualTotal([3 1 2]);observedDemand];
+Modeled_kWh = [modeledTotal([3 1 2]);modeledDemand];
+householdDemand = table(EnergyQuantity,Observed_kWh,Modeled_kWh);
+writetable(householdDemand,fullfile(outDir,'validation_household_demand.csv'));
+disp(householdDemand);
+fprintf('Composite demand bias: %.4f%% (actual PV and grid data are from different years).\n',100*(modeledDemand-observedDemand)/observedDemand);
+
 %% Three grouped bar charts with explicit light theme AFTER plotting
 names={'Grid imports','Grid exports','PV generation'};
 fileNames={'grid_imports_comparison.png','grid_exports_comparison.png','pv_generation_comparison.png'};
@@ -155,6 +166,6 @@ for k=1:3
         'Resolution',200,'BackgroundColor',[1 1 1]);
     close(fig);
 end
-fprintf('Saved 3 plots and 2 CSVs to %s\n',outDir);
+fprintf('Saved 3 plots and 3 CSVs to %s\n',outDir);
 fprintf('SCE Dec 2023-Oct 2024 aligned by month with solar Dec 2025-Oct 2026.\n');
 fprintf('No fitted demand/PV scaling; November omitted due to incomplete SCE coverage.\n');
