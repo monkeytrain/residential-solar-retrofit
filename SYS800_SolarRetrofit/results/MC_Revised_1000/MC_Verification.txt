@@ -1,0 +1,9 @@
+NPV matrix dimensions: 1000 x 21
+Production seed: 800
+Pilot seed: 801
+Pilot realizations: 100
+mcN: 1000
+mcError: 1.36424205265939e-12
+Feasible observations: 21000 of 21000
+Clipping totals by criterion:
+3 0 0 
