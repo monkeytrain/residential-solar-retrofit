@@ -54,3 +54,10 @@ MODEL LIMITATIONS
 Outputs are comparative planning estimates, not verified future utility
 bills or regulatory approvals. See the final report for assumptions,
 verification results and limitations.
+
+DATA PRIVACY
+The SCE interval dataset (data/sce_observed_usage.csv) has had its
+identifying metadata removed and filename changed. All detailed usage
+records and timestamps are preserved unchanged. The solar monitoring
+CSV contains no direct personal identifiers. Do not distribute original
+utility exports with identifying metadata.
