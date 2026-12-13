@@ -1,8 +1,8 @@
 %% SYS 800: single representative-year validation (no calibration)
 % Put this script in SYS800_SolarRetrofit project root.
 % Put the TWO supplied CSVs in the project's data/ folder, using these names:
-%   SCE_Usage_8014172872_11-07-23_to_11-07-24(1).csv
-%   monitoring_data(1).csv
+%   sce_observed_usage.csv
+%   monitoring_data.csv
 % Requires existing data/198638-0.parquet, data/pvwatts_hourly.csv,
 % and +sim/calculateEnergyFlows.m. Run: validate_single_year_4kW
 clearvars; clc; close all;
@@ -27,7 +27,7 @@ comparisonMonths = [12; (1:10)'];
 labels = ["Dec";"Jan";"Feb";"Mar";"Apr";"May";"Jun";"Jul";"Aug";"Sep";"Oct"];
 
 %% SCE raw interval records
-sceFile = fullfile(dataDir,'SCE_Usage_8014172872_11-07-23_to_11-07-24.csv');
+sceFile = fullfile(dataDir,'sce_observed_usage.csv');
 assert(isfile(sceFile),'Missing SCE file: %s',sceFile);
 fid=fopen(sceFile,'r','n','UTF-8'); assert(fid>=0,'Cannot open SCE file');
 found=false;
