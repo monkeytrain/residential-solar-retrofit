@@ -1,0 +1,6 @@
+Iterations,MaxWinProbabilityChange_1,MaxWinProbabilityChange_2,MaxWinProbabilityChange_3
+100,0,0,0.025
+250,0,0,0.041
+500,0,0,0.00900000000000001
+750,0,0,0.00566666666666665
+1000,0,0,0
