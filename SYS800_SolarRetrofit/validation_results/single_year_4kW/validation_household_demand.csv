@@ -1,0 +1,5 @@
+EnergyQuantity,Observed_kWh,Modeled_kWh
+PV generation,7142.585,6392.71266600014
+Grid imports,7148.83,7974.75998346116
+Grid exports,2869.46,3193.17291770088
+Calculated household demand,11421.955,11174.2997317604
